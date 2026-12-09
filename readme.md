@@ -1,7 +1,7 @@
 # MetaForge 2026 · 檔案日期與詳細資訊修改工具
 # MetaForge 2026 · File Date & Details Editor
 
-這是一款專為 Windows 設計的免費小工具，讓你不用懂任何程式指令，只要「把檔案拖進去」，就能輕鬆修改檔案的**建立日期、修改日期、作者名稱**，或是**一鍵清除檔案裡的個人隱私資訊**。
+這是一款專為 Windows 設計的免費小工具，讓你不用懂任何程式指令，只要「選擇檔案」，就能輕鬆修改檔案的**建立日期、修改日期、作者名稱**，或是**一鍵清除檔案裡的個人隱私資訊**。
 
 A simple, user-friendly Windows desktop tool with a modern dark interface. No coding or command-line skills required—just **drag and drop your files** to easily change their **creation date, modified date, author info**, or **wipe personal metadata** in one click.
 
@@ -9,10 +9,7 @@ A simple, user-friendly Windows desktop tool with a modern dark interface. No co
 
 ## 📸 軟體介面預覽 | Interface Preview
 
-![MetaForge 2026 軟體介面截圖](screenshot.png)
-
-> 💡 **小提醒 (Note)：** 請將軟體截圖命名為 `screenshot.png` 並上傳到與本說明檔相同的 GitHub 資料夾中，圖片就會自動顯示在這裡囉！  
-> *(Upload a screenshot named `screenshot.png` to the root of this repository to display the preview image above.)*
+![MetaForge 2026 軟體介面截圖](EN-MetaForge_win-file-meta-editor-2026.png)(ZHTW-MetaForge_win-file-meta-editor-2026.png)
 
 ---
 
