@@ -5,6 +5,8 @@ A modern, dark-themed bilingual (**繁體中文 / English**) desktop utility for
 
 一個現代化深色介面的雙語（**繁體中文 / English**）Windows 桌面工具，透過 Python 與底層 Win32 API，支援拖放批次修改檔案時間戳記、系統屬性旗標，以及文件與圖片的中繼資料（Metadata）。
 
+
+windows exe免安裝執行檔下載：https://github.com/blues32767/win-file-meta-editor/releases/download/v1/MetaForge_win-file-meta-editor-2026.exe
 ---
 
 ## ✨ Key Features | 核心特色
