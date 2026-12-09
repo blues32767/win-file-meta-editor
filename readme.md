@@ -7,19 +7,19 @@ A simple, user-friendly Windows desktop tool with a modern dark interface. No co
 
 ---
 
-## 📸 軟體介面預覽 | Interface Preview
-
-![Interface Preview](EN-MetaForge_win-file-meta-editor-2026.png)
-![MetaForge 2026 軟體介面截圖](ZHTW-MetaForge_win-file-meta-editor-2026.png)
-
----
-
 ## 📥 立即下載（免安裝） | Download (No Installation Required)
 
 一般使用者不需要安裝 Python，直接下載下方執行檔，點兩下就能使用：  
 Regular users do not need to install Python. Just download the `.exe` file below and double-click to run:
 
 👉 **[點此下載 Windows 免安裝版 (MetaForge_win-file-meta-editor-2026.exe)](https://github.com/blues32767/win-file-meta-editor/releases/download/v1/MetaForge_win-file-meta-editor-2026.exe)**
+---
+
+## 📸 軟體介面預覽 | Interface Preview
+
+![Interface Preview](EN-MetaForge_win-file-meta-editor-2026.png)
+![MetaForge 2026 軟體介面截圖](ZHTW-MetaForge_win-file-meta-editor-2026.png)
+
 
 ---
 
