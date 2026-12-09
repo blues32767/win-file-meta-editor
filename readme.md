@@ -9,7 +9,8 @@ A simple, user-friendly Windows desktop tool with a modern dark interface. No co
 
 ## 📸 軟體介面預覽 | Interface Preview
 
-![MetaForge 2026 軟體介面截圖](EN-MetaForge_win-file-meta-editor-2026.png)(ZHTW-MetaForge_win-file-meta-editor-2026.png)
+![Interface Preview](EN-MetaForge_win-file-meta-editor-2026.png)
+![MetaForge 2026 軟體介面截圖](ZHTW-MetaForge_win-file-meta-editor-2026.png)
 
 ---
 
